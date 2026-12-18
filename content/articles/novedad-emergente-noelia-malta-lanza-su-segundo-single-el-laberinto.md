@@ -11,7 +11,7 @@ author: Marta Menjíbar
 section: musica
 category: analisis-de-albumes
 categoryLabel: Fresh radar
-image: https://3ejmd55n1g.ucarecd.net/0806c8aa-f111-4144-892f-1f3e47ce4a27/-/crop/1440x617/0,335/-/preview/
+image: https://3ejmd55n1g.ucarecd.net/c165b139-febb-43d6-9c1b-f69ccd7e28b5/-/crop/1015x436/31,122/-/preview/
 featured: true
 ---
 
