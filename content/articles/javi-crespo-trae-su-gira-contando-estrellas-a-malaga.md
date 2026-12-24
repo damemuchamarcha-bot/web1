@@ -1,6 +1,6 @@
 ---
 title: "Javi Crespo trae su gira “Contando estrellas” a Málaga "
-date: 2026-12-16T17:06:00.000+01:00
+date: 2026-12-24T12:30:00.000+01:00
 excerpt: "Javi Crespo canta su nuevo disco “Contando Estrellas” en la Sala
   Trinchera, Málaga. Forma parte de su gira de conciertos de 2027, que tendrá
   paradas en Madrid, Barcelona, Córdoba, Sevilla o Málaga, entre otras. "
