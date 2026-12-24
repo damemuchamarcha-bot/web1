@@ -4,11 +4,17 @@ date: 2026-12-16T17:06:00.000+01:00
 excerpt: "Javi Crespo canta su nuevo disco “Contando Estrellas” en la Sala
   Trinchera, Málaga. Forma parte de su gira de conciertos de 2027, que tendrá
   paradas en Madrid, Barcelona, Córdoba, Sevilla o Málaga, entre otras. "
+meta_description: "Javi Crespo canta su nuevo disco “Contando Estrellas” en la
+  Sala Trinchera, Málaga. Forma parte de su gira de conciertos de 2027, que
+  tendrá paradas en Madrid, Barcelona, Córdoba, Sevilla o Málaga, entre otras. "
+keywords: javi crespo, málaga, sala trinchera, ot2025, contando estrellas
 author: Dame Marcha
 section: musica
 category: directos
 image: https://3ejmd55n1g.ucarecd.net/f42f38c6-b851-4abf-9698-e02925d3b065/
 featured: true
+galeria:
+  - https://3ejmd55n1g.ucarecd.net/1fd45441-fc0e-4d77-9a6a-440a532af211/
 ---
 El cantante cordobés, **Javi Crespo**, actuará el próximo **8 de enero** en la **Sala Trinchera**, ubicada en la capital malagueña. El artista llenará el espacio de música urbana, pop melódico e incluso alguna balada, prometiendo crear una experiencia mágica para los espectadores. 
 
