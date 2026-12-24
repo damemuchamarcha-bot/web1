@@ -26,4 +26,4 @@ Crespo concursó en el programa "**La Voz**" en 2022, del que salió ganador. M�
 
 Durante la gira del programa, anunció la publicación de su primer disco “**Contando Estrellas**”, estrenado el **11 de diciembre** y que ha logrado cautivar a sus seguidores. El álbum cuenta con canciones enérgicas y urbanas como ***Contando Estrellas*** o ***Si fuera por mí***, y otras más íntimas y personales como ***Contacto Cero***. Estas formarán parte de su presentación en directo en las ciudades que conforman el *tour*. 
 
-Entradas disponibles todavía en la ciudad **[aquí](https://www.enterticket.es/eventos/javi-crespo-en-malaga-712583).**
+Entradas disponibles todavía en Málaga **[aquí](https://www.enterticket.es/eventos/javi-crespo-en-malaga-712583).**
